@@ -1,0 +1,551 @@
+NOTE from PE     0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+NOTE from PE     0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to  8000000.
+NOTE from PE     0: coupler_init: Atmos PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Ocean PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Land PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Ice PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Running with SERIAL coupling.
+NOTE from PE     0: coupler_init: Sending most recent fluxes to ocean.
+NOTE from PE     0: diag_manager_mod::diag_manager_init: You are using the legacy version of the diag table
+NOTE from PE     0: field_manager_init:: You are using the legacy version of the field_table
+NOTE from PE     0: open_param_file: INPUT/MOM_input_202604 has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_override has been opened successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_input_202604 has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_layout has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_override has been closed successfully.
+NOTE from PE     0: open_param_file: INPUT/COBALT_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/COBALT_override has been opened successfully.
+NOTE from PE     0: close_param_file: INPUT/COBALT_input has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/COBALT_override has been closed successfully.
+NOTE from PE     0: g_tracer_print_info: Dumping generic tracer namelists tree:
+NOTE from PE     0: g_tracer_print_info: Number of prognostic generic tracers =   42
+NOTE from PE     0: g_tracer_print_info: Number of diagnostic generic tracers =   38
+NOTE from PE     0: gex_read_field_table: Cannot dump field list "/coupler_mod/atm_to_lnd_ex". No additional field will be exchanged
+NOTE from PE     0: gex_read_field_table: Cannot dump field list "/coupler_mod/lnd_to_atm_ex". No additional field will be exchanged
+NOTE from PE     0: gex_read_field_table: Cannot dump field list "/coupler_mod/atm_to_ocn_ex". No additional field will be exchanged
+NOTE from PE     0: gex_read_field_table: Cannot dump field list "/coupler_mod/ocn_to_atm_ex". No additional field will be exchanged
+NOTE from PE     0: grid2_mod/get_grid_cell_vertices domain is not present, global data will be read
+NOTE from PE     0: grid2_mod/get_grid_cell_centers domain is not present, global data will be read
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: grid2_mod/get_grid_cell_centers domain is not present, global data will be read
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: open_param_file: INPUT/SIS_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/SIS_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/SIS_override has been opened successfully.
+NOTE from PE     0: callTree: ---> ice_model_init(), ice_model.F90
+
+WARNING from PE     0: MOM_obsolete_params: INTERSPERSED_ICE_THERMO is an obsolete run-time flag.
+
+NOTE from PE     0: MOM_domains_init: reading maskmap information from INPUT/mask_table.524.32x80
+NOTE from PE     0: callTree:    o domains initialized (ice_model_init)
+NOTE from PE     0: callTree:    ---> SIS_initialize_fixed(), SIS_fixed_initialization.F90
+NOTE from PE     0: callTree:       ---> set_grid_metrics(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          ---> set_grid_metrics_from_mosaic(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- set_grid_metrics_from_mosaic()
+NOTE from PE     0: callTree:          ---> set_derived_metrics(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- set_derived_metrics()
+NOTE from PE     0: callTree:       <--- set_grid_metrics()
+NOTE from PE     0: callTree:       ---> initialize_topography_from_file(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          ---> apply_topography_edits_from_file(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- initialize_topography_from_file()
+NOTE from PE     0: callTree:          ---> limit_topography(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- limit_topography()
+NOTE from PE     0: callTree:          ---> initialize_masks(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- initialize_masks()
+NOTE from PE     0: callTree:          ---> MOM_initialize_rotation(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:             ---> set_rotation_planetary(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:             <--- set_rotation_planetary()
+NOTE from PE     0: callTree:          <--- MOM_initialize_rotation()
+NOTE from PE     0: callTree:          ---> MOM_calculate_grad_Coriolis(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- MOM_calculate_grad_Coriolis()
+NOTE from PE     0: callTree:       <--- SIS_initialize_fixed()
+NOTE from PE     0:   SIS_hor_grid.F90, set_hor_grid: allocating metrics
+NOTE from PE     0: callTree:       ---> ice_model_init():restore_from_restart_files ice_model.res.nc
+NOTE from PE     0: SIS_restart: SIS run restarted using : INPUT/ice_model.res.nc
+NOTE from PE     0: SIS_restart: sym_u_ice_C initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sym_v_ice_C initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sym_str_s initialization confirmed by name.
+NOTE from PE     0: SIS_restart: Unknown restart variable str_s queried for initialization.
+NOTE from PE     0: SIS_restart: enth_ice initialization confirmed by name.
+NOTE from PE     0: SIS_restart: enth_snow initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sal_ice initialization confirmed by name.
+NOTE from PE     0: SIS_restart: Unknown restart variable stress_mag queried for initialization.
+NOTE from PE     0: SIS_restart: coszen initialization confirmed by name.
+NOTE from PE     0: SIS_restart: T_skin initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_mom initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_heat initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_moist initialization confirmed by name.
+NOTE from PE     0: callTree:       <--- ice_model_init():restore_from_restart_files
+
+WARNING from PE     0: MOM_file_parser : CONCENTRATION_INIT_CONFIG over-ridden.  Line: 'CONCENTRATION_INIT_CONFIG = "file"' in file INPUT/SIS_override.
+
+
+WARNING from PE     0: MOM_file_parser : ICE_THICKNESS_INIT_CONFIG over-ridden.  Line: 'ICE_THICKNESS_INIT_CONFIG = "file"' in file INPUT/SIS_override.
+
+NOTE from PE     0: callTree:       ---> SIS_slow_thermo_init(), SIS_slow_thermo.F90
+NOTE from PE     0: callTree:       <--- SIS_slow_thermo_init()
+NOTE from PE     0: callTree:       ---> SIS_dyn_trans_init(), SIS_dyn_trans.F90
+NOTE from PE     0: callTree:       <--- SIS_dyn_trans_init()
+NOTE from PE     0: callTree:       ---> SIS_fast_thermo_init(), SIS_fast_thermo.F90
+NOTE from PE     0: callTree:       <--- SIS_fast_thermo_init()
+
+WARNING from PE     0: Unused line in INPUT/SIS_input : ARCTIC_ICE_EDGE_IC = 67.0
+
+
+WARNING from PE     0: Unused line in INPUT/SIS_input : ICE_INIT_MASS = 900.0
+
+NOTE from PE     0: close_param_file: INPUT/SIS_input has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/SIS_layout has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/SIS_override has been closed successfully.
+NOTE from PE     0: callTree:    <--- ice_model_init()
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: callTree:    ---> ocean_model_init(), ocean_model_MOM.F90
+NOTE from PE     0: open_param_file: INPUT/MOM_input_202604 has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_override has been opened successfully.
+
+WARNING from PE     0: MOM_file_parser : DIABATIC_FIRST over-ridden.  Line: 'DIABATIC_FIRST = False' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : DT over-ridden.  Line: 'DT = 400' in file INPUT/MOM_override.
+
+NOTE from PE     0: MOM_domains_init: reading maskmap information from INPUT/mask_table.524.32x80
+
+WARNING from PE     0: OBC_ZERO_VORTICITY, OBC_FREESLIP_VORTICITY, OBC_COMPUTED_VORTICITY and OBC_SPECIFIED_VORTICITY are obsolete, use OBC_VORTICITY_CONFIG instead.
+
+
+WARNING from PE     0: OBC_ZERO_STRAIN, OBC_FREESLIP_STRAIN, OBC_COMPUTED_STRAIN and OBC_SPECIFIED_STRAIN are obsolete, use OBC_STRAIN_CONFIG instead.
+
+
+WARNING from PE     0: MOM_file_parser : TIDE_REF_DATE over-ridden.  Line: 'TIDE_REF_DATE = 2000,1,1' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : TIDE_NODAL_REF_DATE over-ridden.  Line: 'TIDE_NODAL_REF_DATE = 2000,7,2' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : GENERIC_TRACER_IC_FILE over-ridden.  Line: 'GENERIC_TRACER_IC_FILE = "NEP_COBALT_spinup_2003_202604_spongeuv.nc"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : MLE_USE_PBL_MLD over-ridden.  Line: 'MLE_USE_PBL_MLD = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: categorize_axes: Failed to identify x- and y- axes in the axis list (nx_segment_003, ny_segment_003, time) of a variable being read from INPUT/obcs.nc
+
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+
+WARNING from PE     0: categorize_axes: Failed to identify x- and y- axes in the axis list (nx_segment_004, ny_segment_004, time) of a variable being read from INPUT/obcs.nc
+
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_1.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_2.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_3.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_4.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_5.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_6.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_7.nc
+
+WARNING from PE     0: MOM_file_parser : SPONGE over-ridden.  Line: 'SPONGE = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_DAMPING_FILE over-ridden.  Line: 'SPONGE_DAMPING_FILE = "nep_10km_damp_2dy_dist_fillnn_gaussmooth_sig_20gc.nc"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_UV over-ridden.  Line: 'SPONGE_UV = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_UV_DAMPING_FILE over-ridden.  Line: 'SPONGE_UV_DAMPING_FILE = "nep_10km_damp_2dy_dist_fillnn_gaussmooth_sig_20gc.nc"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_IDAMP_U_var over-ridden.  Line: 'SPONGE_IDAMP_U_var = "Idamp"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_IDAMP_V_var over-ridden.  Line: 'SPONGE_IDAMP_V_var = "Idamp"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : VISC_REM_BT_WEIGHT_BUG over-ridden.  Line: 'VISC_REM_BT_WEIGHT_BUG = False' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : HREF_FOR_MLD over-ridden.  Line: 'HREF_FOR_MLD = 5.0' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : DIAG_MLD_DENSITY_DIFF over-ridden.  Line: 'DIAG_MLD_DENSITY_DIFF = 0.03' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : BBL_EFFIC over-ridden.  Line: 'BBL_EFFIC = 0.0' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : CHL_FROM_FILE over-ridden.  Line: 'CHL_FROM_FILE = False' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : EPBL_ANSWER_DATE over-ridden.  Line: 'EPBL_ANSWER_DATE = 20231231' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : EPBL_MLD_ITER_BUG over-ridden.  Line: 'EPBL_MLD_ITER_BUG = False' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : PHA_MLD_CALC over-ridden.  Line: 'PHA_MLD_CALC = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : PHA_MLD_USE_DELTA_RHO over-ridden.  Line: 'PHA_MLD_USE_DELTA_RHO = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : PHA_MLD_HREF over-ridden.  Line: 'PHA_MLD_HREF = 10.0' in file INPUT/MOM_override.
+
+NOTE from PE     0: MOM_restart: Unable to find tres_x_001   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_001   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_001   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_001   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_002   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_002   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_002   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_002   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_003   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_003   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_003   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_003   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_004   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_004   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_004   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_004   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_005   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_005   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_005   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_005   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_006   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_006   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_006   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_006   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_007   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_007   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_007   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_007   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_008   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_008   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_008   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_008   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_009   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_009   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_009   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_009   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_010   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_010   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_010   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_010   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_011   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_011   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_011   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_011   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_012   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_012   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_012   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_012   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_013   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_013   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_013   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_013   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_014   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_014   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_014   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_014   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_015   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_015   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_015   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_015   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_016   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_016   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_016   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_016   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_017   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_017   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_017   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_017   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_018   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_018   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_018   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_018   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_019   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_019   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_019   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_019   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_020   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_020   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_020   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_020   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_021   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_021   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_021   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_021   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_022   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_022   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_022   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_022   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_023   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_023   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_023   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_023   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_024   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_024   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_024   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_024   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_025   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_025   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_025   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_025   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_026   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_026   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_026   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_026   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_027   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_027   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_027   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_027   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_028   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_028   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_028   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_028   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_029   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_029   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_029   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_029   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_030   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_030   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_030   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_030   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_031   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_031   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_031   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_031   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_032   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_032   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_032   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_032   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_033   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_033   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_033   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_033   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_034   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_034   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_034   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_034   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_035   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_035   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_035   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_035   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_036   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_036   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_036   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_036   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_037   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_037   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_037   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_037   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_038   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_038   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_038   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_038   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_039   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_039   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_039   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_039   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_040   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_040   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_040   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_040   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_041   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_041   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_041   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_041   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_x_042   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_x_042   initialization confirmed by name.
+NOTE from PE     0: MOM_restart: Unable to find tres_y_042   queried by pointer, possibly because of the suspect comparison of pointers by ASSOCIATED.
+NOTE from PE     0: MOM_restart: tres_y_042   initialization confirmed by name.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : THICKNESS_FILE = "nep_10km_init_1993-01-01_glorys.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : ADJUST_THICKNESS = True
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : INTERPOLATE_RES_FN = False
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : GILL_EQUATORIAL_LD = True
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : N2_FLOOR_IOMEGA2 = 0.0
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : CHL_FILE = "seawifs-clim-1997-2010.nep.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : PEN_SW_SCALE = 10.0
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input_202604 : PEN_SW_FRAC = 0.42
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_layout : #override OCEAN_OMP_THREADS = 1
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_override : # Update the nodal modulation of the tide every year
+
+NOTE from PE     0: ==== Completed MOM6 Coupled Initialization ====
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: data_override_init: You are using the legacy version of the data table.
+NOTE from PE     0: atm_land_ice_flux_exchange_mod: tracer "co2" not present in the atmosphere
+NOTE from PE     0: xgrid_mod: reading exchange grid information from mosaic grid file
+NOTE from PE     0: diag_field_init in atm_land_ice_flux_exchange_mod: diagnostic field "dynamics", "area" is not in the diag_table
+NOTE from PE     0: xgrid_mod: reading exchange grid information from mosaic grid file

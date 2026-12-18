@@ -30,7 +30,7 @@ for key in "${!hcdir[@]}"; do
 
     # if [ ! -d "${newfol}/${metadatafol}" ]; then
     echo "** Extracting from ${tarfile} **"
-    echo "tar xvf $tarfile -C $newfol
+    tar xvf $tarfile -C $newfol
     # fi
 
   done

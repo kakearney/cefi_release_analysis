@@ -1,0 +1,6 @@
+#override CONCENTRATION_INIT_CONFIG = "file"
+#override ICE_THICKNESS_INIT_CONFIG = "file"
+#override ICE_CONCENTRATION_FILE = "nep10k_glorys_ice_init_1993_01_01.nc"
+#override ICE_CONCENTRATION_IC_VAR = "aice"
+#override ICE_THICKNESS_FILE = "nep10k_glorys_ice_init_1993_01_01.nc"
+#override ICE_THICKNESS_IC_VAR = "hm"

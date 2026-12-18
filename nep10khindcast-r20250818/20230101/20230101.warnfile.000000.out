@@ -1,0 +1,432 @@
+NOTE from PE     0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+NOTE from PE     0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to  8000000.
+NOTE from PE     0: coupler_init: Atmos PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Ocean PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Land PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Ice PE range:      0  2035 ens_01
+NOTE from PE     0: coupler_init: Running with SERIAL coupling.
+NOTE from PE     0: coupler_init: Sending most recent fluxes to ocean.
+NOTE from PE     0: You are using the legacy version of the field_table
+NOTE from PE     0: open_param_file: INPUT/MOM_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_override has been opened successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_input has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_layout has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/MOM_override has been closed successfully.
+NOTE from PE     0: open_param_file: INPUT/COBALT_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/COBALT_override has been opened successfully.
+NOTE from PE     0: close_param_file: INPUT/COBALT_input has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/COBALT_override has been closed successfully.
+NOTE from PE     0: g_tracer_print_info: Dumping generic tracer namelists tree:
+NOTE from PE     0: g_tracer_print_info: Number of prognostic generic tracers =   40
+NOTE from PE     0: g_tracer_print_info: Number of diagnostic generic tracers =   33
+NOTE from PE     0: grid2_mod/get_grid_cell_vertices domain is not present, global data will be read
+NOTE from PE     0: grid2_mod/get_grid_cell_centers domain is not present, global data will be read
+NOTE from PE     0: You are using the legacy table.
+NOTE from PE     0: grid2_mod/get_grid_cell_centers domain is not present, global data will be read
+NOTE from PE     0: You are using the legacy table.
+NOTE from PE     0: open_param_file: INPUT/SIS_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/SIS_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/SIS_override has been opened successfully.
+NOTE from PE     0: callTree: ---> ice_model_init(), ice_model.F90
+
+WARNING from PE     0: MOM_obsolete_params: INTERSPERSED_ICE_THERMO is an obsolete run-time flag.
+
+NOTE from PE     0: MOM_domains_init: reading maskmap information from INPUT/mask_table.524.32x80
+NOTE from PE     0: callTree:    o domains initialized (ice_model_init)
+NOTE from PE     0: callTree:    ---> SIS_initialize_fixed(), SIS_fixed_initialization.F90
+NOTE from PE     0: callTree:       ---> set_grid_metrics(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          ---> set_grid_metrics_from_mosaic(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- set_grid_metrics_from_mosaic()
+NOTE from PE     0: callTree:          ---> set_derived_metrics(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- set_derived_metrics()
+NOTE from PE     0: callTree:       <--- set_grid_metrics()
+NOTE from PE     0: callTree:       ---> initialize_topography_from_file(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          ---> apply_topography_edits_from_file(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- initialize_topography_from_file()
+NOTE from PE     0: callTree:          ---> limit_topography(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- limit_topography()
+NOTE from PE     0: callTree:          ---> initialize_masks(), MOM_grid_initialize.F90
+NOTE from PE     0: callTree:          <--- initialize_masks()
+NOTE from PE     0: callTree:          ---> MOM_initialize_rotation(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:             ---> set_rotation_planetary(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:             <--- set_rotation_planetary()
+NOTE from PE     0: callTree:          <--- MOM_initialize_rotation()
+NOTE from PE     0: callTree:          ---> MOM_calculate_grad_Coriolis(), MOM_shared_initialization.F90
+NOTE from PE     0: callTree:          <--- MOM_calculate_grad_Coriolis()
+NOTE from PE     0: callTree:       <--- SIS_initialize_fixed()
+NOTE from PE     0:   SIS_hor_grid.F90, set_hor_grid: allocating metrics
+NOTE from PE     0: callTree:       ---> ice_model_init():restore_from_restart_files ice_model.res.nc
+NOTE from PE     0: SIS_restart: SIS run restarted using : INPUT/ice_model.res.nc
+NOTE from PE     0: SIS_restart: sym_u_ice_C initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sym_v_ice_C initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sym_str_s initialization confirmed by name.
+NOTE from PE     0: SIS_restart: Unknown restart variable str_s queried for initialization.
+NOTE from PE     0: SIS_restart: enth_ice initialization confirmed by name.
+NOTE from PE     0: SIS_restart: enth_snow initialization confirmed by name.
+NOTE from PE     0: SIS_restart: sal_ice initialization confirmed by name.
+NOTE from PE     0: SIS_restart: Unknown restart variable stress_mag queried for initialization.
+NOTE from PE     0: SIS_restart: coszen initialization confirmed by name.
+NOTE from PE     0: SIS_restart: T_skin initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_mom initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_heat initialization confirmed by name.
+NOTE from PE     0: SIS_restart: rough_moist initialization confirmed by name.
+NOTE from PE     0: callTree:       <--- ice_model_init():restore_from_restart_files
+NOTE from PE     0: callTree:       ---> SIS_slow_thermo_init(), SIS_slow_thermo.F90
+NOTE from PE     0: callTree:       <--- SIS_slow_thermo_init()
+NOTE from PE     0: callTree:       ---> SIS_dyn_trans_init(), SIS_dyn_trans.F90
+
+WARNING from PE     0: MOM_file_parser : ICE_STATS_INTERVAL over-ridden.  Line: 'ICE_STATS_INTERVAL = 10.' in file INPUT/SIS_override.
+
+NOTE from PE     0: callTree:       <--- SIS_dyn_trans_init()
+NOTE from PE     0: callTree:       ---> SIS_fast_thermo_init(), SIS_fast_thermo.F90
+NOTE from PE     0: callTree:       <--- SIS_fast_thermo_init()
+
+WARNING from PE     0: Unused line in INPUT/SIS_input : TRACER_ADV_REFILL_MASSLESS = True
+
+NOTE from PE     0: close_param_file: INPUT/SIS_input has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/SIS_layout has been closed successfully.
+NOTE from PE     0: close_param_file: INPUT/SIS_override has been closed successfully.
+NOTE from PE     0: callTree:    <--- ice_model_init()
+NOTE from PE     0: You are using the legacy table.
+NOTE from PE     0: callTree:    ---> ocean_model_init(), ocean_model_MOM.F90
+NOTE from PE     0: open_param_file: INPUT/MOM_input has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_layout has been opened successfully.
+NOTE from PE     0: open_param_file: INPUT/MOM_override has been opened successfully.
+
+WARNING from PE     0: MOM_obsolete_params: ETA_TOLERANCE_AUX is an obsolete run-time flag.
+
+
+WARNING from PE     0: MOM_file_parser : DIABATIC_FIRST over-ridden.  Line: 'DIABATIC_FIRST = False' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : DT over-ridden.  Line: 'DT = 400' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : DO_GEOTHERMAL over-ridden.  Line: 'DO_GEOTHERMAL = True' in file INPUT/MOM_override.
+
+NOTE from PE     0: MOM_domains_init: reading maskmap information from INPUT/mask_table.524.32x80
+
+WARNING from PE     0: MOM_file_parser : TIDE_REF_DATE occurs more times than is permitted. Line: 'TIDE_REF_DATE = 1993,1,1' in file INPUT/MOM_input is being ignored.
+
+
+WARNING from PE     0: MOM_file_parser : TIDE_NODAL_REF_DATE over-ridden.  Line: 'TIDE_NODAL_REF_DATE = 2023,7,2' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : GENERIC_TRACER_IC_FILE over-ridden.  Line: 'GENERIC_TRACER_IC_FILE = "NEP_COBALT_spinup_92-93_new_relax_ts_2003_restart.nc"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : MLE_USE_PBL_MLD over-ridden.  Line: 'MLE_USE_PBL_MLD = True' in file INPUT/MOM_override.
+
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_1.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_2.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_3.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_4.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_5.nc
+NOTE from PE     0: MOM_restart: MOM run restarted using : INPUT/MOM.res_6.nc
+
+WARNING from PE     0: MOM_file_parser : SPONGE over-ridden.  Line: 'SPONGE = True' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : SPONGE_DAMPING_FILE over-ridden.  Line: 'SPONGE_DAMPING_FILE = "nep_10km_damp_2dy_dist_fillnn_gaussmooth_sig_20gc.nc"' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: categorize_axes: Failed to identify x- and y- axes in the axis list (nx_segment_003, ny_segment_003, time) of a variable being read from INPUT/obcs.nc
+
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_003.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+
+WARNING from PE     0: categorize_axes: Failed to identify x- and y- axes in the axis list (nx_segment_004, ny_segment_004, time) of a variable being read from INPUT/obcs.nc
+
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tu_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/tz_004.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+NOTE from PE     0: time_interp_external_mod: file INPUT/bgc_cobalt.nc  has only one time level
+
+WARNING from PE     0: MOM_file_parser : TIDE_REF_DATE occurs more times than is permitted. Line: 'TIDE_REF_DATE = 1993,1,1' in file INPUT/MOM_input is being ignored.
+
+NOTE from PE     0: MOM_harmonic_analysis: HA_END_TIME is zero or negative. Harmonic analysis will not be performed.
+
+WARNING from PE     0: MOM_file_parser : BBL_EFFIC over-ridden.  Line: 'BBL_EFFIC = 0.0' in file INPUT/MOM_override.
+
+
+WARNING from PE     0: MOM_file_parser : CHL_FROM_FILE over-ridden.  Line: 'CHL_FROM_FILE = False' in file INPUT/MOM_override.
+
+NOTE from PE     0: You are using the legacy table.
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : TIDE_ADD_EQ_PHASE = True
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : DTFREEZE_DP = -7.75E-08
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : GINT = 0.0098
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : THICKNESS_FILE = "nep_10km_init_1993-01-01_glorys.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : ADJUST_THICKNESS = True
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : MEKE_BGSRC = 1.0E-13
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : INTERPOLATE_RES_FN = False
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : GILL_EQUATORIAL_LD = True
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : N2_FLOOR_IOMEGA2 = 0.0
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : INT_TIDE_DECAY_SCALE = 300.3003003003003
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : KAPPA_ITIDES = 6.28319E-04
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : KAPPA_H2_FACTOR = 0.84
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : TKE_ITIDE_MAX = 0.1
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : TIDEAMP_FILE = "tideamp.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : H2_FILE = "topog.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : CHL_FILE = "seawifs-clim-1997-2010.nep.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : PEN_SW_SCALE = 10.0
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : PEN_SW_FRAC = 0.42
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_UV_DAMPING_FILE = "nep_10km_damp_2dy_20gc.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_UV_STATE_FILE = "nep_10k_glorys_mnClim.nc"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_U_VAR = "uo"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_V_VAR = "vo"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_IDAMP_U_var = "Idamp_u"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_input : SPONGE_IDAMP_V_var = "Idamp_v"
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_layout : #override OCEAN_OMP_THREADS = 1
+
+
+WARNING from PE     0: Unused line in INPUT/MOM_override : # Update the nodal modulation of the tide every year
+
+NOTE from PE     0: ==== Completed MOM6 Coupled Initialization ====
+NOTE from PE     0: You are using the legacy table.
+NOTE from PE     0: atm_land_ice_flux_exchange_mod: tracer "co2" not present in the atmosphere
+NOTE from PE     0: xgrid_mod: reading exchange grid information from mosaic grid file
+NOTE from PE     0: diag_field_init in atm_land_ice_flux_exchange_mod: diagnostic field "dynamics", "area" is not in the diag_table
+NOTE from PE     0: xgrid_mod: reading exchange grid information from mosaic grid file
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (ocean_model_rho2/internal_heat_heat_tendency) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (ocean_model_rho2/internal_heat_h_tendency) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt_z/irr_mem_sfc) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt_z/irr_acclim) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt_z/irr_mem) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/fnfeso4red_sed) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/mld03) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/wc_vert_int_jprod_n2amx) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/wc_vert_int_net_phyto_resp) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/wc_vert_int_chemoautopp) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (generic_cobalt/dp_fac) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (ocean_model/difmxylo) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (ocean_model_z/dispkexyfo) NOT registered
+
+
+WARNING from PE     0: diag_util_mod::opening_file: module/field_name (ocean_model_z/Kd_itides) NOT registered
+
+
+WARNING from PE     0: diag_manager_mod::closing_file: module/output_field ocean_model_rho2/opottemppmdiff, skip one time level, maybe send_data never called
+
+NOTE from PE     0: diag_util_mod::diag_data_out: The time for the file ocean_month_rho2 has gone backwards. There may be missing values for some of the variables
+
+WARNING from PE     0: diag_manager_mod::closing_file: module/output_field ocean_model_rho2/osaltpmdiff, skip one time level, maybe send_data never called
+
+NOTE from PE     0: diag_util_mod::diag_data_out: The time for the file ocean_month_rho2 has gone backwards. There may be missing values for some of the variables
