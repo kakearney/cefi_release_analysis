@@ -1,0 +1,9 @@
+! Put the contents of your COBALT_input file here
+do_case2_mod = True		   
+z_burial = 20.0
+z_denit = 20.0
+scale_burial = 1.0   
+frac_mu_stress_Sm = 0.4
+frac_mu_stress_Md = 0.4
+frac_mu_stress_Lg = 0.4
+frac_mu_stress_Di = 0.4
